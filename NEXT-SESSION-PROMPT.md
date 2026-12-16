@@ -12,6 +12,10 @@ Then:
 - Still his calls: the name it goes out under (stealth blueprint vs building in public), and whether a paid checkout is designed now or with the first paid release.
 - Picture first: a crude page he can react to early, not a finished build.
 
+## Parallel lane: logo bounce loop (2026-12-16, daily piece)
+
+If Noah opens on the bouncing logo, read `docs/sessions/2026-12-16-logo-bounce-loop.md` first. Bounce, colours, size control, 20 s loop and phosphor trail are done in Cavalry. In order: confirm the time-wrap expressions (frames 0 to 10 clean), then the sound (wall and corner hits worked out from the maths, built into a 20 s audio file), then the CRT look (a private filter plugin with its own directive). Every code change goes out as a full block.
+
 ## Parallel lane: heritage motion studies (not the primary)
 
 If Noah opens on the blackletter and weaving series instead, read memory `project_heritage_motion_studies.md` and the logs `docs/sessions/2026-10-28-heritage-motion-studies.md` and `docs/sessions/2026-11-11-type-archive-spec-and-sourcing.md` first. Since 2026-11-11 the series is a self-initiated spec for the Fell types (17th century, "source is old, handling is new"), with sources in `cavalry/loom-to-letter/sources/SOURCES.md`. Also waiting on him: a roman to pair with the blackletter fonts, and whether the Luttrell palette stays. The National Typefounding Collection design jam is separate and lives outside this repo (memory `project-ntc-design-jam.md`). Waiting on him: his Figma mapping of the studies, which page colour plays which role, and where the series lives (`cavalry/loom-to-letter/` is untracked in this public repo on purpose). Build Cavalry scenes from his frames; no people or animals in any frame.
