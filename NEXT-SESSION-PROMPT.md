@@ -14,7 +14,7 @@ Then:
 
 ## Parallel lane: logo bounce loop (2026-12-16, daily piece)
 
-If Noah opens on the bouncing logo, read `docs/sessions/2026-12-16-logo-bounce-loop.md` first. Bounce, colours, size control, 20 s loop and phosphor trail are done in Cavalry. In order: confirm the time-wrap expressions (frames 0 to 10 clean), then the sound (wall and corner hits worked out from the maths, built into a 20 s audio file), then the CRT look (a private filter plugin with its own directive). Every code change goes out as a full block.
+The bounce, colours, size control, 20 s loop, phosphor trail and time wrap are all done and checked. The hit sound is done too (2026-12-17, `docs/sessions/2026-12-17-logo-bounce-sound.md`), with the WAV in `PRODUCTION/12_DECEMBER/AUDIO/`. The CRT look is the only piece left, and its plugin has its own directive in `~/Desktop/2026/EES/BUILDS/CRT/NEXT-SESSION-PROMPT.md`. Phase 2 there is blocked until Noah sends Figma's Mask type and Dispersion type dropdowns, opened. Every code change goes out as a full block.
 
 ## Parallel lane: heritage motion studies (not the primary)
 
